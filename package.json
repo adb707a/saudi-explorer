@@ -15,7 +15,7 @@
     "@fontsource/noto-kufi-arabic": "^5.3.0",
     "@turf/distance": "^7.4.0",
     "@turf/length": "^7.4.0",
-    "lucide-react": "^1.77.0",
+    "lucide-react": "^1.83.0",
     "maplibre-gl": "^6.19.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
